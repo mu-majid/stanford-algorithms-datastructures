@@ -8,6 +8,7 @@ This Algorithm takes less than theta(n^3)
 @TODO: Truncate The CEx Matrix (UnDo the padding)
 """
 
+import utils.session
 import numpy as np
 import math
 
